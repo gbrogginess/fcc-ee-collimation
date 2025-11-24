@@ -1,2 +1,9 @@
 GEMITT_X: 7.4e-10
 GEMITT_Y: 2.5e-12
+min_bsc:
+  at_element:
+  - qc0l.1..3_aper_exit
+  - qc1l2.1..0_aper_exit
+  values:
+  - 12.58602258360436
+  - 71.59047495781603
